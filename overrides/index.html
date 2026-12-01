@@ -32,10 +32,22 @@
 <!-- Analytics -->
 {% block analytics %}
 <!-- Privacy-friendly analytics by Plausible -->
-<script async src="https://plausible.platomo.de/js/pa-zowNrCtPdTXP6Rhaw64Fy.js"></script>
+<script
+  async
+  src="https://plausible.platomo.de/js/pa-zowNrCtPdTXP6Rhaw64Fy.js"
+></script>
 <script>
-  window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
-  plausible.init()
+  ((window.plausible =
+    window.plausible ||
+    function () {
+      (plausible.q = plausible.q || []).push(arguments);
+    }),
+    (plausible.init =
+      plausible.init ||
+      function (i) {
+        plausible.o = i || {};
+      }));
+  plausible.init();
 </script>
 
 {% endblock %}
@@ -828,7 +840,13 @@
               min-height: 30px;
               cursor: pointer;
             "
-            onclick="window.open('https://www.platomo.de','_blank','noopener,noreferrer')"
+            onclick="
+              window.open(
+                'https://www.platomo.de',
+                '_blank',
+                'noopener,noreferrer',
+              )
+            "
           />
         </div>
         <div
@@ -843,7 +861,13 @@
               min-height: 30px;
               cursor: pointer;
             "
-            onclick="window.open('https://tu-dresden.de/bu/verkehr/ivs/msp','_blank','noopener,noreferrer')"
+            onclick="
+              window.open(
+                'https://tu-dresden.de/bu/verkehr/ivs/msp',
+                '_blank',
+                'noopener,noreferrer',
+              )
+            "
           />
         </div>
       </div>
