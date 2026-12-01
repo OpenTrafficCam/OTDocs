@@ -31,11 +31,13 @@
 
 <!-- Analytics -->
 {% block analytics %}
-<script
-  defer
-  data-domain="opentrafficcam.org"
-  src="https://plausible.platomo.org/js/script.js"
-></script>
+<!-- Privacy-friendly analytics by Plausible -->
+<script async src="https://plausible.platomo.de/js/pa-zowNrCtPdTXP6Rhaw64Fy.js"></script>
+<script>
+  window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
+  plausible.init()
+</script>
+
 {% endblock %}
 
 <!-- Custom front matter -->
@@ -60,8 +62,8 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://opentrafficcam.org" />
 <meta property="og:image" content="assets/img/header.svg" />
-<link rel="preconnect" href="https://plausible.platomo.org" />
-<link rel="dns-prefetch" href="https://plausible.platomo.org" />
+<link rel="preconnect" href="https://plausible.platomo.de" />
+<link rel="dns-prefetch" href="https://plausible.platomo.de" />
 {% endblock %}
 
 <!--Body starts here-->
