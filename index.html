@@ -60,11 +60,25 @@
     
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
+<!-- Privacy-friendly analytics by Plausible -->
 <script
-  defer
-  data-domain="opentrafficcam.org"
-  src="https://plausible.platomo.org/js/script.js"
+  async
+  src="https://plausible.platomo.de/js/pa-zowNrCtPdTXP6Rhaw64Fy.js"
 ></script>
+<script>
+  ((window.plausible =
+    window.plausible ||
+    function () {
+      (plausible.q = plausible.q || []).push(arguments);
+    }),
+    (plausible.init =
+      plausible.init ||
+      function (i) {
+        plausible.o = i || {};
+      }));
+  plausible.init();
+</script>
+
 
     
 <meta
@@ -87,8 +101,8 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://opentrafficcam.org" />
 <meta property="og:image" content="assets/img/header.svg" />
-<link rel="preconnect" href="https://plausible.platomo.org" />
-<link rel="dns-prefetch" href="https://plausible.platomo.org" />
+<link rel="preconnect" href="https://plausible.platomo.de" />
+<link rel="dns-prefetch" href="https://plausible.platomo.de" />
 
   </head>
   
@@ -3846,7 +3860,13 @@
               min-height: 30px;
               cursor: pointer;
             "
-            onclick="window.open('https://www.platomo.de','_blank','noopener,noreferrer')"
+            onclick="
+              window.open(
+                'https://www.platomo.de',
+                '_blank',
+                'noopener,noreferrer',
+              )
+            "
           />
         </div>
         <div
@@ -3861,7 +3881,13 @@
               min-height: 30px;
               cursor: pointer;
             "
-            onclick="window.open('https://tu-dresden.de/bu/verkehr/ivs/msp','_blank','noopener,noreferrer')"
+            onclick="
+              window.open(
+                'https://tu-dresden.de/bu/verkehr/ivs/msp',
+                '_blank',
+                'noopener,noreferrer',
+              )
+            "
           />
         </div>
       </div>
